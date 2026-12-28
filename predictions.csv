@@ -1,0 +1,357 @@
+row_id,task_index,prediction
+31,2,"{
+    ""1"": {
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+32,3,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat01""
+    }
+}"
+33,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 14:20:00"",
+        ""root cause component"": ""MG01"",
+        ""root cause reason"": ""high disk I/O read usage""
+    }
+}"
+34,2,"{
+    ""1"": {
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+35,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 16:17:00"",
+        ""root cause component"": ""IG02"",
+        ""root cause reason"": ""high disk I/O read usage""
+    },
+    ""2"": {
+        ""root cause occurrence datetime"": ""2021-03-12 16:26:00"",
+        ""root cause component"": ""apache02"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+36,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 22:36:00"",
+        ""root cause component"": ""IG02""
+    }
+}"
+37,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 23:53:00""
+    }
+}"
+38,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 06:45:00"",
+        ""root cause component"": ""MG01""
+    }
+}"
+39,3,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat04""
+    }
+}"
+40,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 14:50:00"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+41,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 16:59:00""
+    }
+}"
+42,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 17:43:00""
+    }
+}"
+43,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 18:18:00"",
+        ""root cause component"": ""MG01"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+44,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 21:07:00"",
+        ""root cause component"": ""Tomcat04"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+67,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 16:17:00"",
+        ""root cause reason"": ""high disk I/O read usage""
+    },
+    ""2"": {
+        ""root cause occurrence datetime"": ""2021-03-12 16:26:00"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+87,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 10:25:00"",
+        ""root cause component"": ""IG02""
+    },
+    ""2"": {
+        ""root cause occurrence datetime"": ""2021-03-12 10:26:00"",
+        ""root cause component"": ""MG01""
+    }
+}"
+88,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 15:10:00"",
+        ""root cause component"": ""MG01""
+    }
+}"
+89,2,"{
+    ""1"": {
+        ""root cause reason"": ""high CPU usage""
+    }
+}"
+90,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 20:47:00"",
+        ""root cause component"": ""Redis01""
+    }
+}"
+93,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-12 10:25:00""
+    },
+    ""2"": {
+        ""root cause occurrence datetime"": ""2021-03-12 10:26:00""
+    }
+}"
+94,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 02:36:00""
+    }
+}"
+95,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 23:05:00""
+    }
+}"
+96,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-24 11:08:00"",
+        ""root cause component"": ""Tomcat03"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+97,3,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat01""
+    }
+}"
+98,2,"{
+    ""1"": {
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+99,3,"{
+    ""1"": {
+        ""root cause component"": ""MG01""
+    }
+}"
+100,6,"{
+    ""1"": {
+        ""root cause component"": ""MG01"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+101,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-24 19:58:00"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+102,2,"{
+    ""1"": {
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+103,5,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 00:12:00"",
+        ""root cause component"": ""MG02""
+    },
+    ""2"": {
+        ""root cause occurrence datetime"": ""2021-03-25 00:19:00"",
+        ""root cause component"": ""apache01""
+    }
+}"
+104,2,"{
+    ""1"": {
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+105,6,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat03"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+106,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 17:22:00"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+107,2,"{
+    ""1"": {
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+108,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 19:01:00"",
+        ""root cause component"": ""IG02"",
+        ""root cause reason"": ""high CPU usage""
+    },
+    ""2"": {
+        ""root cause occurrence datetime"": ""2021-03-25 19:15:00"",
+        ""root cause component"": ""Tomcat04"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+109,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 20:27:00"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+110,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 20:51:00"",
+        ""root cause component"": ""apache01"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+111,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 22:09:00"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+115,6,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat01"",
+        ""root cause reason"": ""high disk I/O read usage""
+    }
+}"
+116,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-23 01:48:00"",
+        ""root cause reason"": ""high disk I/O read usage""
+    }
+}"
+117,3,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat02""
+    }
+}"
+118,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-24 12:37:00"",
+        ""root cause reason"": ""high disk I/O read usage""
+    }
+}"
+119,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-24 14:06:00"",
+        ""root cause reason"": ""high disk space usage""
+    }
+}"
+120,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 00:12:00"",
+        ""root cause reason"": ""network packet loss""
+    },
+    ""2"": {
+        ""root cause occurrence datetime"": ""2021-03-25 00:19:00"",
+        ""root cause reason"": ""high disk I/O read usage""
+    }
+}"
+121,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 02:43:00""
+    }
+}"
+122,6,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat01"",
+        ""root cause reason"": ""high disk I/O read usage""
+    }
+}"
+123,6,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat03"",
+        ""root cause reason"": ""high CPU usage""
+    }
+}"
+124,6,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat03"",
+        ""root cause reason"": ""high CPU usage""
+    }
+}"
+125,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-24 16:47:00""
+    }
+}"
+126,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 06:40:00""
+    }
+}"
+127,4,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 09:38:00"",
+        ""root cause reason"": ""high CPU usage""
+    }
+}"
+128,6,"{
+    ""1"": {
+        ""root cause component"": ""Mysql02"",
+        ""root cause reason"": ""high CPU usage""
+    }
+}"
+129,3,"{
+    ""1"": {
+        ""root cause component"": ""Tomcat04""
+    }
+}"
+130,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 19:01:00"",
+        ""root cause component"": ""IG02"",
+        ""root cause reason"": ""high CPU usage""
+    },
+    ""2"": {
+        ""root cause occurrence datetime"": ""2021-03-25 19:15:00"",
+        ""root cause component"": ""Tomcat04"",
+        ""root cause reason"": ""network packet loss""
+    }
+}"
+131,7,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 19:41:00"",
+        ""root cause component"": ""Tomcat04"",
+        ""root cause reason"": ""high CPU usage""
+    }
+}"
+132,1,"{
+    ""1"": {
+        ""root cause occurrence datetime"": ""2021-03-25 23:16:00""
+    }
+}"
